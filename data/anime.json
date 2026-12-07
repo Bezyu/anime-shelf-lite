@@ -1,6 +1,28 @@
 {
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
   "items": [
+    {
+      "id": 212888,
+      "title": "Overgeared",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx212888-NhyvqPt5aIuJ.jpg",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Fantasy"
+      ],
+      "episodes": 12,
+      "status": "RELEASING",
+      "score": 78,
+      "description": "Sin Yeong-U (a.k.a. Grid), an unlucky man in life and a low-level player in the popular VR game “Satisfy,” finds a powerful item that earns him a rare legendary class title: “Pagma’s Successor.” He’s now a skilled blacksmith who can forge unique weapons and equip the game’s most powerful gear. Grid ...",
+      "anilistUrl": "https://anilist.co/anime/212888",
+      "watchLinks": [
+        {
+          "site": "Crunchyroll",
+          "url": "https://www.crunchyroll.com/series/GT00384004"
+        }
+      ]
+    },
     {
       "id": 195604,
       "title": "Black Clover Season 2",
@@ -30,84 +52,65 @@
       ]
     },
     {
-      "id": 191656,
-      "title": "Even the Student Council Has Its Holes!",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx191656-xFHtxM8SUTdU.png",
+      "id": 205896,
+      "title": "Full Clearing Another World under a Goddess with Zero Believers",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx205896-ElrV8oVAsuax.jpg",
       "genres": [
-        "Comedy",
-        "Ecchi",
-        "Slice of Life"
-      ],
-      "episodes": 12,
-      "status": "RELEASING",
-      "score": 75,
-      "description": "This is Fujinasu Academy, a private high school with top-achieving students located on the outskirts of town.\n\nHigh School 1st-Year Ume Mizunoe has excellent grades in Japanese language class and has received multiple literary awards.\nHowever, his terrible grades in the sciences are affecting his ab...",
-      "anilistUrl": "https://anilist.co/anime/191656",
-      "watchLinks": [
-        {
-          "site": "OceanVeil",
-          "url": "https://oceanveil.net/anime_titles/542"
-        },
-        {
-          "site": "Bilibili TV",
-          "url": "https://www.bilibili.tv/en/media/2433041"
-        },
-        {
-          "site": "iQ",
-          "url": "https://www.iq.com/album/28ki6pjn6a1"
-        }
-      ]
-    },
-    {
-      "id": 202250,
-      "title": "Magic Repo Man: Dumped by My Party, I’ll Cash In With a Cute Support Fairy to Become the Strongest!",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx202250-mpm2cvr92Au2.jpg",
-      "genres": [
-        "Action",
         "Adventure",
         "Fantasy"
       ],
-      "episodes": 12,
+      "episodes": null,
       "status": "RELEASING",
-      "score": 62,
-      "description": "If there's one thing you can never have enough of in a world of RPG-style swords and sorcery, it's magic points! Whether you're fueling spells, techniques, or showing off an incredible ability, you've gotta spend those points to do real damage. But what if you run out?\n\nLent is part of the up-and-co...",
-      "anilistUrl": "https://anilist.co/anime/202250",
+      "score": 65,
+      "description": "RPG player Makoto Takatsuki is hurled into another world with awful skills and stats. But he soon meets a goddess named Noah, who asks him to become her 1st believer in return for blessings.\n\n(Source: J-Novel Club)...",
+      "anilistUrl": "https://anilist.co/anime/205896",
       "watchLinks": [
         {
           "site": "Crunchyroll",
-          "url": "https://www.crunchyroll.com/series/GT00385867/magic-repo-man-dumped-by-my-party-ill-cash-in-with-a-cute-support-fairy-to-become-the-strongest"
-        },
-        {
-          "site": "Bilibili TV",
-          "url": "https://www.bilibili.tv/en/media/2432615"
-        },
-        {
-          "site": "YouTube",
-          "url": "https://www.youtube.com/playlist?list=PLAzayY4fPdjw"
+          "url": "https://www.crunchyroll.com/series/GT00383992/full-clearing-another-world-under-a-goddess-with-zero-believers"
         }
       ]
     },
     {
-      "id": 195516,
-      "title": "The Apothecary Diaries Season 3",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx195516-MJpUZlOberqH.jpg",
+      "id": 213457,
+      "title": "Fool Night",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx213457-gN5p1GZjK3zi.jpg",
       "genres": [
         "Drama",
-        "Mystery"
+        "Psychological",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "episodes": 12,
+      "status": "FINISHED",
+      "score": 81,
+      "description": "The earth of the distant future is covered in thick clouds, and the sun no longer shines. Plants wither, and oxygen is thin. To fight extinction, humankind has developed a technology that turns humans into plants, providing a small amount of oxygen. Is this process sustainable? Is it ethical? Toshir...",
+      "anilistUrl": "https://anilist.co/anime/213457",
+      "watchLinks": [
+        {
+          "site": "Netflix",
+          "url": "https://www.netflix.com/title/81991076"
+        }
+      ]
+    },
+    {
+      "id": 189123,
+      "title": "Blue Box Season 2",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx189123-0secXELIhkIW.jpg",
+      "genres": [
+        "Romance",
+        "Slice of Life",
+        "Sports"
       ],
       "episodes": 12,
       "status": "RELEASING",
-      "score": 85,
-      "description": "In the aftermath of the Shi Clan’s rebellion, things have finally settled down, and Maomao has returned to her old life as a pharmacist in the pleasure district.\n\nOne day, triggered by a breakfast served at the Verdigris House, Maomao senses an anomaly and begins investigating its true nature.\n\nMean...",
-      "anilistUrl": "https://anilist.co/anime/195516",
+      "score": 82,
+      "description": "The second season of Ao no Hako.\n\nAs Taiki and Chinatsu navigate their evolving feelings, a fractured friendship from the past and fierce competition cloud the road to nationals.\n\n(Source: Netflix, edited)...",
+      "anilistUrl": "https://anilist.co/anime/189123",
       "watchLinks": [
         {
-          "site": "Crunchyroll",
-          "url": "https://www.crunchyroll.com/series/G3KHEVDJ7/the-apothecary-diaries"
-        },
-        {
           "site": "Netflix",
-          "url": "https://www.netflix.com/us/title/81712068"
+          "url": "https://www.netflix.com/title/81663323"
         }
       ]
     },
@@ -167,330 +170,206 @@
       ]
     },
     {
-      "id": 213457,
-      "title": "Fool Night",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx213457-gN5p1GZjK3zi.jpg",
-      "genres": [
-        "Drama",
-        "Psychological",
-        "Sci-Fi",
-        "Thriller"
-      ],
-      "episodes": 12,
-      "status": "FINISHED",
-      "score": 81,
-      "description": "The earth of the distant future is covered in thick clouds, and the sun no longer shines. Plants wither, and oxygen is thin. To fight extinction, humankind has developed a technology that turns humans into plants, providing a small amount of oxygen. Is this process sustainable? Is it ethical? Toshir...",
-      "anilistUrl": "https://anilist.co/anime/213457",
-      "watchLinks": [
-        {
-          "site": "Netflix",
-          "url": "https://www.netflix.com/title/81991076"
-        }
-      ]
-    },
-    {
-      "id": 204389,
-      "title": "A Wild Last Boss Appeared! Season 2",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx204389-jCoFCeTthDMy.jpg",
+      "id": 186541,
+      "title": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx186541-caYpLsLmbCh7.jpg",
       "genres": [
         "Action",
-        "Adventure",
-        "Fantasy"
+        "Comedy",
+        "Drama",
+        "Mecha",
+        "Romance",
+        "Sci-Fi"
       ],
-      "episodes": null,
+      "episodes": 13,
       "status": "RELEASING",
-      "score": 74,
-      "description": "The second season of Yasei no Last Boss ga Arawareta!...",
-      "anilistUrl": "https://anilist.co/anime/204389",
+      "score": 69,
+      "description": "Sato Takahiro was an ordinary office worker and hobbyist gamer until the day he woke up on a spaceship–one that strangely resembled a craft from a favorite space-shooter game. With a decked-out ship, a crew full of babes, and a fantastic universe to explore, he's going to make the most of his good l...",
+      "anilistUrl": "https://anilist.co/anime/186541",
       "watchLinks": [
         {
           "site": "Crunchyroll",
-          "url": "https://www.crunchyroll.com/series/GT00361955/a-wild-last-boss-appeared"
-        },
-        {
-          "site": "YouTube",
-          "url": "https://www.youtube.com/playlist?list=PLbuF5Onrcu9fs9Jo_IR9nZ7WrulQuDup-"
+          "url": "https://www.crunchyroll.com/series/GT00384006/reborn-as-a-space-mercenary-i-woke-up-piloting-the-strongest-starship"
         }
       ]
     },
     {
-      "id": 169581,
-      "title": "Magical Explorer",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx169581-UlAviVH36Hxi.png",
+      "id": 195516,
+      "title": "The Apothecary Diaries Season 3",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx195516-MJpUZlOberqH.jpg",
+      "genres": [
+        "Drama",
+        "Mystery"
+      ],
+      "episodes": 12,
+      "status": "RELEASING",
+      "score": 85,
+      "description": "In the aftermath of the Shi Clan’s rebellion, things have finally settled down, and Maomao has returned to her old life as a pharmacist in the pleasure district.\n\nOne day, triggered by a breakfast served at the Verdigris House, Maomao senses an anomaly and begins investigating its true nature.\n\nMean...",
+      "anilistUrl": "https://anilist.co/anime/195516",
+      "watchLinks": [
+        {
+          "site": "Crunchyroll",
+          "url": "https://www.crunchyroll.com/series/G3KHEVDJ7/the-apothecary-diaries"
+        },
+        {
+          "site": "Netflix",
+          "url": "https://www.netflix.com/us/title/81712068"
+        }
+      ]
+    },
+    {
+      "id": 191656,
+      "title": "Even the Student Council Has Its Holes!",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx191656-xFHtxM8SUTdU.png",
+      "genres": [
+        "Comedy",
+        "Ecchi",
+        "Slice of Life"
+      ],
+      "episodes": 12,
+      "status": "RELEASING",
+      "score": 75,
+      "description": "This is Fujinasu Academy, a private high school with top-achieving students located on the outskirts of town.\n\nHigh School 1st-Year Ume Mizunoe has excellent grades in Japanese language class and has received multiple literary awards.\nHowever, his terrible grades in the sciences are affecting his ab...",
+      "anilistUrl": "https://anilist.co/anime/191656",
+      "watchLinks": [
+        {
+          "site": "OceanVeil",
+          "url": "https://oceanveil.net/anime_titles/542"
+        },
+        {
+          "site": "Bilibili TV",
+          "url": "https://www.bilibili.tv/en/media/2433041"
+        },
+        {
+          "site": "iQ",
+          "url": "https://www.iq.com/album/28ki6pjn6a1"
+        }
+      ]
+    },
+    {
+      "id": 206814,
+      "title": "Dragon Ball Super: Beerus",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx206814-PVVzRbf1IQpe.jpg",
       "genres": [
         "Action",
         "Adventure",
+        "Sci-Fi"
+      ],
+      "episodes": null,
+      "status": "RELEASING",
+      "score": 80,
+      "description": "Several years have passed since the fierce battle against Majin Buu, and Earth has finally regained a brief moment of peace. At the same time, Beerus, the God of Destruction, awakens from his long, deep sleep.\nEven Kai and Supreme Kai, aware of Beerus's overwhelming power to destroy entire planets, ...",
+      "anilistUrl": "https://anilist.co/anime/206814",
+      "watchLinks": [
+        {
+          "site": "Netflix",
+          "url": "https://www.netflix.com/title/83189604"
+        },
+        {
+          "site": "Crunchyroll",
+          "url": "https://www.crunchyroll.com/series/GT00389311/dragon-ball-super-beerus"
+        }
+      ]
+    },
+    {
+      "id": 185756,
+      "title": "As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World Season 3",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx185756-xPCl0RyQ7fXD.jpg",
+      "genres": [
+        "Adventure",
+        "Fantasy"
+      ],
+      "episodes": 12,
+      "status": "RELEASING",
+      "score": 68,
+      "description": "The third season of Tensei Kizoku, Kantei Skill de Nariagaru.\n\nNote: On September 4, 2026, it was announced that GeyeG Pictures would take over the production from studio MOTHER while keeping the same staff....",
+      "anilistUrl": "https://anilist.co/anime/185756",
+      "watchLinks": [
+        {
+          "site": "Crunchyroll",
+          "url": "https://www.crunchyroll.com/series/GG5H5XQMD/as-a-reincarnated-aristocrat-ill-use-my-appraisal-skill-to-rise-in-the-world"
+        },
+        {
+          "site": "iQ",
+          "url": "https://www.iq.com/album/onlibp0le1"
+        },
+        {
+          "site": "Bilibili TV",
+          "url": "https://www.bilibili.tv/en/media/2432255"
+        },
+        {
+          "site": "YouTube",
+          "url": "https://www.youtube.com/playlist?list=PLfEwGegYhFGY"
+        }
+      ]
+    },
+    {
+      "id": 191788,
+      "title": "Aoashi Season 2",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx191788-XC6F24LdX6a4.jpg",
+      "genres": [
+        "Sports"
+      ],
+      "episodes": 24,
+      "status": "RELEASING",
+      "score": 82,
+      "description": "Aoi Ashito’s game has now earned him a spot on the A team, but he is quickly overwhelmed by his harsh new reality. Surrounded by elite players like Kuribayashi and Akutsu, practices are just as merciless as the matches. In this U-18 Premier League of powerhouse talent, Ashito must evolve or be crush...",
+      "anilistUrl": "https://anilist.co/anime/191788",
+      "watchLinks": [
+        {
+          "site": "Crunchyroll",
+          "url": "https://www.crunchyroll.com/aoashi"
+        },
+        {
+          "site": "YouTube",
+          "url": "https://www.youtube.com/playlist?list=PLYavYYpKm3cc"
+        },
+        {
+          "site": "iQ",
+          "url": "https://www.iq.com/album/1627dg47zxl"
+        }
+      ]
+    },
+    {
+      "id": 208025,
+      "title": "I'm Dating a Dark Summoner",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx208025-JKvqWNr8rz8l.jpg",
+      "genres": [
+        "Comedy",
         "Ecchi",
         "Fantasy",
         "Romance"
       ],
-      "episodes": 13,
-      "status": "RELEASING",
-      "score": 69,
-      "description": "Few titles are more revered among horndogs-(ahem) connoisseurs of Japanese erotic video games-than Magical Explorer. One day, our smut-loving hero wakes up to find he has been reincarnated into the body of the game’s dreamboat protagonist! Or rather, his hapless comic-relief best friend, Kousuke Tak...",
-      "anilistUrl": "https://anilist.co/anime/169581",
-      "watchLinks": [
-        {
-          "site": "Crunchyroll",
-          "url": "https://www.crunchyroll.com/series/GT00384003/magical-explorer"
-        }
-      ]
-    },
-    {
-      "id": 212888,
-      "title": "Overgeared",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx212888-NhyvqPt5aIuJ.jpg",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Comedy",
-        "Fantasy"
-      ],
       "episodes": 12,
       "status": "RELEASING",
-      "score": 78,
-      "description": "Sin Yeong-U (a.k.a. Grid), an unlucky man in life and a low-level player in the popular VR game “Satisfy,” finds a powerful item that earns him a rare legendary class title: “Pagma’s Successor.” He’s now a skilled blacksmith who can forge unique weapons and equip the game’s most powerful gear. Grid ...",
-      "anilistUrl": "https://anilist.co/anime/212888",
+      "score": 66,
+      "description": "Amona’s a dark summoner with demonic powers. Roni’s a devout priest who’s way too uptight. By all rights, they should hate each other. Instead, they end up fast-tracking their enemies-to-lovers arc with a one-night stand that somehow insists on becoming a recurring event. Now they must hide their si...",
+      "anilistUrl": "https://anilist.co/anime/208025",
       "watchLinks": [
         {
-          "site": "Crunchyroll",
-          "url": "https://www.crunchyroll.com/series/GT00384004"
+          "site": "HIDIVE",
+          "url": "https://www.hidive.com/season/39541"
         }
       ]
     },
     {
-      "id": 205909,
-      "title": "Firefly Wedding",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx205909-DM0fAzNQulod.jpg",
+      "id": 200455,
+      "title": "Even Though I'm a Super Timid Noble Girl, I Accepted the Bet From My Cunning Fiancé",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx200455-P3XStRQMJ7Di.png",
       "genres": [
-        "Drama",
+        "Comedy",
+        "Fantasy",
         "Romance"
       ],
       "episodes": 12,
       "status": "RELEASING",
-      "score": 76,
-      "description": "On the surface, Satoko has it all—she’s beautiful, the daughter of a nobleman, and at a prime age for marriage. Unfortunately, she is also quite ill and only has a short time left to live. Before she can secure a marriage that will redeem her worth in her family’s eyes, she finds herself the target ...",
-      "anilistUrl": "https://anilist.co/anime/205909",
+      "score": 67,
+      "description": "I was reborn as a villainous daughter in a reverse harem otome game. \n\nAfter being sick with a high fever at the age of 10, Pia Rockwell suddenly remembered her past life as a university student in Japan. But far from going down the villainess route, all this super timid girl wants is to finally use...",
+      "anilistUrl": "https://anilist.co/anime/200455",
       "watchLinks": [
         {
           "site": "Crunchyroll",
-          "url": "https://www.crunchyroll.com/series/GT00383999"
-        }
-      ]
-    },
-    {
-      "id": 210482,
-      "title": "STEEL BALL RUN JoJo's Bizarre Adventure 2nd - 3rd STAGE",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx210482-P1VNKbqdJ6Zj.jpg",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Drama",
-        "Mystery",
-        "Supernatural"
-      ],
-      "episodes": 11,
-      "status": "FINISHED",
-      "score": 86,
-      "description": "In the 2nd STAGE, a desert crossing spanning roughly 750 miles- the land that Johnny Joestar and Gyro Zeppeli must challenge, is home to the area that is feared as the \"Devil's Palm.\" In 1875, a threat lurking in said desert wiped out a cavalry of 26 people, eliciting fear from the local native peop...",
-      "anilistUrl": "https://anilist.co/anime/210482",
-      "watchLinks": [
-        {
-          "site": "Netflix",
-          "url": "https://www.netflix.com/title/82116553"
-        }
-      ]
-    },
-    {
-      "id": 187402,
-      "title": "A Tale of the Secret Saint",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx187402-ReKkLwFmMV3q.jpg",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Fantasy"
-      ],
-      "episodes": null,
-      "status": "RELEASING",
-      "score": 69,
-      "description": "Fia always dreamed of becoming a knight. Born into a family of knights, she’s the least talented among them, but she still clutches to her hope and trains with everything she has. When the day comes for her to slay a small demon and prove her worth, she ends up face to face with a dragon instead! A ...",
-      "anilistUrl": "https://anilist.co/anime/187402",
-      "watchLinks": [
-        {
-          "site": "Crunchyroll",
-          "url": "https://www.crunchyroll.com/series/GT00371633"
-        },
-        {
-          "site": "Bilibili TV",
-          "url": "https://www.bilibili.tv/en/media/2431959"
-        },
-        {
-          "site": "YouTube",
-          "url": "https://www.youtube.com/playlist?list=PLFsBVQsxttbw"
-        },
-        {
-          "site": "iQ",
-          "url": "https://www.iq.com/album/1tnlbxdm3vt"
-        }
-      ]
-    },
-    {
-      "id": 180894,
-      "title": "Romelia War Chronicle",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx180894-o3pz4DWFm3je.png",
-      "genres": [
-        "Adventure",
-        "Drama",
-        "Fantasy"
-      ],
-      "episodes": 12,
-      "status": "RELEASING",
-      "score": 74,
-      "description": "Romelia and her party succeed in defeating the Demon King Zelgis, though Prince Henri’s reckless charge forces them into a grueling battle. In the aftermath, Romelia is branded \"dead weight\" for not fighting directly, and the Prince unilaterally breaks off their engagement. Denied a place in the vic...",
-      "anilistUrl": "https://anilist.co/anime/180894",
-      "watchLinks": [
-        {
-          "site": "YouTube",
-          "url": "https://www.youtube.com/@anime.romeliasenki"
-        },
-        {
-          "site": "Crunchyroll",
-          "url": "https://www.crunchyroll.com/series/GT00384007/romelia-war-chronicle"
-        }
-      ]
-    },
-    {
-      "id": 97940,
-      "title": "Black Clover",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx97940-fyh8o7gNbha0.png",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Comedy",
-        "Fantasy"
-      ],
-      "episodes": 170,
-      "status": "FINISHED",
-      "score": 79,
-      "description": "In a world where magic is everything, Asta and Yuno are both found abandoned at a church on the same day. While Yuno is gifted with exceptional magical powers, Asta is the only one in this world without any. At the age of fifteen, both receive grimoires, magic books that amplify their holder’s magic...",
-      "anilistUrl": "https://anilist.co/anime/97940",
-      "watchLinks": [
-        {
-          "site": "Crunchyroll",
-          "url": "https://www.crunchyroll.com/series/GRE50KV36/black-clover"
-        },
-        {
-          "site": "Hulu",
-          "url": "https://www.hulu.com/series/black-clover-f6451467-97a8-4ddf-9ae8-e9e4cbb53fc8"
-        },
-        {
-          "site": "Netflix",
-          "url": "https://www.netflix.com/title/80238012"
-        },
-        {
-          "site": "Bilibili TV",
-          "url": "https://www.bilibili.tv/media/1000677"
-        }
-      ]
-    },
-    {
-      "id": 213805,
-      "title": "The Ramparts of Ice Season 2",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx213805-Nokui3uWlIlw.png",
-      "genres": [
-        "Comedy",
-        "Drama",
-        "Romance",
-        "Slice of Life"
-      ],
-      "episodes": 13,
-      "status": "RELEASING",
-      "score": 83,
-      "description": "Koyuki, the isolated girl; Miki, the former school idol; Minato, the guy with no concept of personal space; and Youta, the gentle basketball player. Clumsy, frustrating, yet deeply endearing — this coming-of-age ensemble drama of crisscrossing hearts marches on.\n\nAs they grow closer, Koyuki and Mina...",
-      "anilistUrl": "https://anilist.co/anime/213805",
-      "watchLinks": [
-        {
-          "site": "Netflix",
-          "url": "https://www.netflix.com/title/82031882"
-        }
-      ]
-    },
-    {
-      "id": 180136,
-      "title": "The Exiled Heavy Knight Knows How to Game the System",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx180136-gtMTCRlOD4OE.jpg",
-      "genres": [
-        "Action",
-        "Fantasy"
-      ],
-      "episodes": 26,
-      "status": "RELEASING",
-      "score": 68,
-      "description": "Born into a prestigious family of master swordsmen, Elymas Edvaughn’s future shatters when he awakens the so-called “defective” Heavy Knight class. Disowned and cast out, he regains memories of another life—and realizes this world mirrors a VR game he once mastered. Armed with knowledge no one else ...",
-      "anilistUrl": "https://anilist.co/anime/180136",
-      "watchLinks": [
-        {
-          "site": "Crunchyroll",
-          "url": "https://www.crunchyroll.com/series/GT00378018/the-exiled-heavy-knight-knows-how-to-game-the-system"
-        },
-        {
-          "site": "YouTube",
-          "url": "https://www.youtube.com/playlist?list=PLwLSw1_eDZl3yq1oZEC8iNCwgMsg0NmIZ"
-        },
-        {
-          "site": "Bilibili TV",
-          "url": "https://www.bilibili.tv/media/2411725"
-        },
-        {
-          "site": "iQ",
-          "url": "https://www.iq.com/album/a5a0t3nwm1"
-        }
-      ]
-    },
-    {
-      "id": 178083,
-      "title": "Tokyo Revengers: War of the Three Titans Arc",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx178083-bg7pg6TCHwtG.jpg",
-      "genres": [
-        "Action",
-        "Drama",
-        "Romance",
-        "Supernatural"
-      ],
-      "episodes": 13,
-      "status": "RELEASING",
-      "score": 78,
-      "description": "Sequel to Tokyo Revengers: Tenjiku-hen....",
-      "anilistUrl": "https://anilist.co/anime/178083",
-      "watchLinks": [
-        {
-          "site": "YouTube",
-          "url": "https://www.youtube.com/@animetoman"
-        },
-        {
-          "site": "Hulu",
-          "url": "https://www.hulu.com/series/1a195a35-e19c-4e36-b609-3b1c451f6ce4"
-        }
-      ]
-    },
-    {
-      "id": 209872,
-      "title": "Ranma1/2 (2024) Season 3",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx209872-RBeVPqwejHFp.jpg",
-      "genres": [
-        "Action",
-        "Comedy",
-        "Romance"
-      ],
-      "episodes": 12,
-      "status": "RELEASING",
-      "score": 79,
-      "description": "The third season of Ranma 1/2 (2024).\n\nMore rivals and misadventures follow Ranma and Akane as Cologne trains Ryouga, a cookie war crumbles out of control, and Shampoo brews new schemes.\n\n(Source: Netflix, edited)...",
-      "anilistUrl": "https://anilist.co/anime/209872",
-      "watchLinks": [
-        {
-          "site": "Netflix",
-          "url": "https://www.netflix.com/title/81171925"
+          "url": "https://www.crunchyroll.com/series/GT00365562"
         }
       ]
     },
@@ -544,32 +423,108 @@
       ]
     },
     {
-      "id": 207329,
-      "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/b207329-6VPeZIDfF4Sr.png",
+      "id": 210482,
+      "title": "STEEL BALL RUN JoJo's Bizarre Adventure 2nd - 3rd STAGE",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx210482-P1VNKbqdJ6Zj.jpg",
       "genres": [
+        "Action",
         "Adventure",
-        "Comedy",
-        "Fantasy",
-        "Slice of Life"
+        "Drama",
+        "Mystery",
+        "Supernatural"
+      ],
+      "episodes": 11,
+      "status": "FINISHED",
+      "score": 86,
+      "description": "In the 2nd STAGE, a desert crossing spanning roughly 750 miles- the land that Johnny Joestar and Gyro Zeppeli must challenge, is home to the area that is feared as the \"Devil's Palm.\" In 1875, a threat lurking in said desert wiped out a cavalry of 26 people, eliciting fear from the local native peop...",
+      "anilistUrl": "https://anilist.co/anime/210482",
+      "watchLinks": [
+        {
+          "site": "Netflix",
+          "url": "https://www.netflix.com/title/82116553"
+        }
+      ]
+    },
+    {
+      "id": 205909,
+      "title": "Firefly Wedding",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx205909-DM0fAzNQulod.jpg",
+      "genres": [
+        "Drama",
+        "Romance"
       ],
       "episodes": 12,
       "status": "RELEASING",
-      "score": 74,
-      "description": "Rein, an enchanter, is suddenly expelled from his guild one day. But instead of despairing, he declares, “Now I can do anything!” and begins reclaiming the massive number of enhancement points he once poured into his guildmates’ gear, setting off on a brand-new path as an adventurer.\nGathering aroun...",
-      "anilistUrl": "https://anilist.co/anime/207329",
+      "score": 76,
+      "description": "On the surface, Satoko has it all—she’s beautiful, the daughter of a nobleman, and at a prime age for marriage. Unfortunately, she is also quite ill and only has a short time left to live. Before she can secure a marriage that will redeem her worth in her family’s eyes, she finds herself the target ...",
+      "anilistUrl": "https://anilist.co/anime/205909",
       "watchLinks": [
         {
           "site": "Crunchyroll",
-          "url": "https://www.crunchyroll.com/series/GT00384016/"
+          "url": "https://www.crunchyroll.com/series/GT00383999"
+        }
+      ]
+    },
+    {
+      "id": 97940,
+      "title": "Black Clover",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx97940-fyh8o7gNbha0.png",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Fantasy"
+      ],
+      "episodes": 170,
+      "status": "FINISHED",
+      "score": 79,
+      "description": "In a world where magic is everything, Asta and Yuno are both found abandoned at a church on the same day. While Yuno is gifted with exceptional magical powers, Asta is the only one in this world without any. At the age of fifteen, both receive grimoires, magic books that amplify their holder’s magic...",
+      "anilistUrl": "https://anilist.co/anime/97940",
+      "watchLinks": [
+        {
+          "site": "Crunchyroll",
+          "url": "https://www.crunchyroll.com/series/GRE50KV36/black-clover"
         },
         {
-          "site": "YouTube",
-          "url": "https://www.youtube.com/playlist?list=PLcCDyXGi-y_w"
+          "site": "Hulu",
+          "url": "https://www.hulu.com/series/black-clover-f6451467-97a8-4ddf-9ae8-e9e4cbb53fc8"
+        },
+        {
+          "site": "Netflix",
+          "url": "https://www.netflix.com/title/80238012"
         },
         {
           "site": "Bilibili TV",
-          "url": "https://www.bilibili.tv/en/media/2432178"
+          "url": "https://www.bilibili.tv/media/1000677"
+        }
+      ]
+    },
+    {
+      "id": 202250,
+      "title": "Magic Repo Man: Dumped by My Party, I’ll Cash In With a Cute Support Fairy to Become the Strongest!",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx202250-mpm2cvr92Au2.jpg",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "episodes": 12,
+      "status": "RELEASING",
+      "score": 62,
+      "description": "If there's one thing you can never have enough of in a world of RPG-style swords and sorcery, it's magic points! Whether you're fueling spells, techniques, or showing off an incredible ability, you've gotta spend those points to do real damage. But what if you run out?\n\nLent is part of the up-and-co...",
+      "anilistUrl": "https://anilist.co/anime/202250",
+      "watchLinks": [
+        {
+          "site": "Crunchyroll",
+          "url": "https://www.crunchyroll.com/series/GT00385867/magic-repo-man-dumped-by-my-party-ill-cash-in-with-a-cute-support-fairy-to-become-the-strongest"
+        },
+        {
+          "site": "Bilibili TV",
+          "url": "https://www.bilibili.tv/en/media/2432615"
+        },
+        {
+          "site": "YouTube",
+          "url": "https://www.youtube.com/playlist?list=PLAzayY4fPdjw"
         }
       ]
     },
@@ -622,97 +577,56 @@
       ]
     },
     {
-      "id": 159042,
-      "title": "Reincarnated as a Sword Season 2",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx159042-GGFwlDskc5vR.png",
+      "id": 180136,
+      "title": "The Exiled Heavy Knight Knows How to Game the System",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx180136-gtMTCRlOD4OE.jpg",
       "genres": [
         "Action",
-        "Adventure",
         "Fantasy"
       ],
-      "episodes": 12,
+      "episodes": 26,
       "status": "RELEASING",
-      "score": 75,
-      "description": "The second season of Tensei Shitara Ken Deshita.\nNote: Each episode was streamed one week in advance of the TV broadcast starting on October 1, 2026 on Abema. Regular broadcasting began on October 8, 2026....",
-      "anilistUrl": "https://anilist.co/anime/159042",
+      "score": 68,
+      "description": "Born into a prestigious family of master swordsmen, Elymas Edvaughn’s future shatters when he awakens the so-called “defective” Heavy Knight class. Disowned and cast out, he regains memories of another life—and realizes this world mirrors a VR game he once mastered. Armed with knowledge no one else ...",
+      "anilistUrl": "https://anilist.co/anime/180136",
       "watchLinks": [
         {
-          "site": "HIDIVE",
-          "url": "https://www.hidive.com/season/39506"
+          "site": "Crunchyroll",
+          "url": "https://www.crunchyroll.com/series/GT00378018/the-exiled-heavy-knight-knows-how-to-game-the-system"
         },
         {
-          "site": "Amazon Prime Video",
-          "url": "https://www.amazon.com/gp/video/detail/B0HLCHQS6T"
+          "site": "YouTube",
+          "url": "https://www.youtube.com/playlist?list=PLwLSw1_eDZl3yq1oZEC8iNCwgMsg0NmIZ"
+        },
+        {
+          "site": "Bilibili TV",
+          "url": "https://www.bilibili.tv/media/2411725"
         },
         {
           "site": "iQ",
-          "url": "https://www.iq.com/album/1v4ebkyoz21"
-        },
-        {
-          "site": "YouTube",
-          "url": "https://www.youtube.com/playlist?list=PLcSpWjb7H0lk"
-        },
-        {
-          "site": "Bilibili TV",
-          "url": "https://www.bilibili.tv/en/media/2432099"
+          "url": "https://www.iq.com/album/a5a0t3nwm1"
         }
       ]
     },
     {
-      "id": 204650,
-      "title": "TOUGEN ANKI: Nikko Kegon Falls Arc",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx204650-cAQOzQ84Lwk8.png",
+      "id": 213805,
+      "title": "The Ramparts of Ice Season 2",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx213805-Nokui3uWlIlw.png",
       "genres": [
-        "Action",
-        "Mystery",
-        "Supernatural"
+        "Comedy",
+        "Drama",
+        "Romance",
+        "Slice of Life"
       ],
-      "episodes": 12,
+      "episodes": 13,
       "status": "RELEASING",
-      "score": 73,
-      "description": "After battling in Kyoto and Nerima, the Rasetsu Academy students have grown stronger. But Yaoroshi leaves the academy to join the Oni Brigade for their \"the total eradication of the Momotaro.\"\n\nWhen Shiki realizes that they also target noncombatants, he sets out after Yaoroshi to bring him back. Mea...",
-      "anilistUrl": "https://anilist.co/anime/204650",
+      "score": 83,
+      "description": "Koyuki, the isolated girl; Miki, the former school idol; Minato, the guy with no concept of personal space; and Youta, the gentle basketball player. Clumsy, frustrating, yet deeply endearing — this coming-of-age ensemble drama of crisscrossing hearts marches on.\n\nAs they grow closer, Koyuki and Mina...",
+      "anilistUrl": "https://anilist.co/anime/213805",
       "watchLinks": [
-        {
-          "site": "YouTube",
-          "url": "https://www.youtube.com/@tougen_anki"
-        },
-        {
-          "site": "Crunchyroll",
-          "url": "https://www.crunchyroll.com/series/GP5HJ84D2/tougen-anki"
-        },
-        {
-          "site": "Bilibili TV",
-          "url": "https://www.bilibili.tv/en/media/2431878"
-        },
-        {
-          "site": "Amazon Prime Video",
-          "url": "https://www.amazon.com/dp/B0FCM3YGCQ"
-        },
         {
           "site": "Netflix",
-          "url": "https://www.netflix.com/title/81969861"
-        }
-      ]
-    },
-    {
-      "id": 195571,
-      "title": "The Vermilion Mask",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx195571-fvj7u5GI7BRT.jpg",
-      "genres": [
-        "Action",
-        "Drama",
-        "Supernatural"
-      ],
-      "episodes": null,
-      "status": "RELEASING",
-      "score": 67,
-      "description": "\"The Mask” gives power to anyone who wears it.\n\nAt times, that means endless possibility, or unimaginable tragedy…\n\nPeru, pupil of the legendary mask maker Gaston Roux, becomes controlled by the “Mask of the Warrior God,” and unintentionally kills his friends, and even his own master.\n\nIn order to p...",
-      "anilistUrl": "https://anilist.co/anime/195571",
-      "watchLinks": [
-        {
-          "site": "Crunchyroll",
-          "url": "https://www.crunchyroll.com/series/GT00384015"
+          "url": "https://www.netflix.com/title/82031882"
         }
       ]
     },
@@ -770,305 +684,6 @@
       ]
     },
     {
-      "id": 220622,
-      "title": "STEEL BALL RUN JoJo's Bizarre Adventure 4th - 6th STAGE",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx220622-hndO4F9uiIRV.jpg",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Drama",
-        "Mystery",
-        "Supernatural"
-      ],
-      "episodes": 12,
-      "status": "NOT_YET_RELEASED",
-      "score": null,
-      "description": "In the 4th STAGE, as they race toward Kansas City, Johnny Joestar and Gyro Zeppeli come face to face with a mysterious man who tells them, \"If you kill me, you can leave this place\"... \n\nWho is this man, and can they escape?(Source: Netflix Anime, edited)...",
-      "anilistUrl": "https://anilist.co/anime/220622",
-      "watchLinks": [
-        {
-          "site": "Netflix",
-          "url": "https://www.netflix.com/title/82116553"
-        }
-      ]
-    },
-    {
-      "id": 199007,
-      "title": "#I'm Looking For a Zombie",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx199007-8R1HsnflnHJE.jpg",
-      "genres": [
-        "Action",
-        "Comedy",
-        "Horror",
-        "Mystery",
-        "Supernatural"
-      ],
-      "episodes": 12,
-      "status": "RELEASING",
-      "score": 58,
-      "description": "It may be a ruined city ravaged by zombies, but to Aki and her friends, it’s amazing! Having grown up only hearing stories of the old world and the mysterious outbreak that wiped out humanity, she sets off with her childhood friends in search of her missing father. Things quickly become a fight for ...",
-      "anilistUrl": "https://anilist.co/anime/199007",
-      "watchLinks": [
-        {
-          "site": "Crunchyroll",
-          "url": "https://www.crunchyroll.com/series/GT00383996/im-looking-for-a-zombie"
-        }
-      ]
-    },
-    {
-      "id": 195539,
-      "title": "Cyberpunk: Edgerunners 2",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx195539-4LdfmKIHzuxr.png",
-      "genres": [
-        "Action",
-        "Drama",
-        "Sci-Fi"
-      ],
-      "episodes": 10,
-      "status": "FINISHED",
-      "score": 83,
-      "description": "Cyberpunk: Edgerunners 2 pulls you back into Night City, where lives become entangled to the extreme. Weak, a washed-up cyberpunk legend, is now forced to live without chrome as he searches for a sense of purpose in a world that’s passed him by. Meanwhile, the deadly nomad D sets out on a path to re...",
-      "anilistUrl": "https://anilist.co/anime/195539",
-      "watchLinks": [
-        {
-          "site": "Netflix",
-          "url": "https://www.netflix.com/title/81744227"
-        }
-      ]
-    },
-    {
-      "id": 207191,
-      "title": "Hello, I am a Witch and my Crush Wants me to Make a Love Potion!",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx207191-VgkIzfH92WoZ.jpg",
-      "genres": [
-        "Fantasy",
-        "Romance"
-      ],
-      "episodes": 12,
-      "status": "RELEASING",
-      "score": 75,
-      "description": "“Make me a love potion.”\n\nAnd with that single sentence, the Good Witch of the Lake’s secret crush on the dashing Sir Harij ends in heartbreak. Still, when he promises to help her gather the ingredients, Rose is thrilled at the chance to gaze upon a man she’d normally never get to interact with. She...",
-      "anilistUrl": "https://anilist.co/anime/207191",
-      "watchLinks": [
-        {
-          "site": "Crunchyroll",
-          "url": "https://www.crunchyroll.com/series/GT00378072/hello-i-am-a-witch-and-my-crush-wants-me-to-make-a-love-potion"
-        }
-      ]
-    },
-    {
-      "id": 176301,
-      "title": "The Apothecary Diaries Season 2",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx176301-TIGmldLffQGX.jpg",
-      "genres": [
-        "Drama",
-        "Mystery"
-      ],
-      "episodes": 24,
-      "status": "FINISHED",
-      "score": 88,
-      "description": "Using her wit and vast knowledge of medicines and poisons alike, Maomao played a pivotal role in solving a series of mysteries and conspiracies that plagued the imperial court. Having recently come to terms with the secrets of her parents, she returns to fulfill her normal duties on behalf of the em...",
-      "anilistUrl": "https://anilist.co/anime/176301",
-      "watchLinks": [
-        {
-          "site": "Crunchyroll",
-          "url": "https://www.crunchyroll.com/series/G3KHEVDJ7/the-apothecary-diaries"
-        },
-        {
-          "site": "Netflix",
-          "url": "https://www.netflix.com/title/81712068"
-        }
-      ]
-    },
-    {
-      "id": 206949,
-      "title": "Nia Liston: The Merciless Maiden",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx206949-4HYI3YuP0eLI.png",
-      "genres": [
-        "Action",
-        "Fantasy"
-      ],
-      "episodes": 25,
-      "status": "RELEASING",
-      "score": 74,
-      "description": "A great hero lies undefeated on her deathbed, regretting that she never found a foe who could take her down. She never intended to meet her fate anywhere other than on the battlefield, and her peaceful demise has her wishing desperately that things could have been different... But when she suddenly ...",
-      "anilistUrl": "https://anilist.co/anime/206949",
-      "watchLinks": [
-        {
-          "site": "HIDIVE",
-          "url": "https://www.hidive.com/season/39540"
-        },
-        {
-          "site": "Bilibili TV",
-          "url": "https://www.bilibili.tv/en/media/2433665"
-        },
-        {
-          "site": "iQ",
-          "url": "https://www.iq.com/album/tvod2397yt"
-        }
-      ]
-    },
-    {
-      "id": 172192,
-      "title": "A Returner's Magic Should be Special Season 2",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx172192-W7P5xEUaxF3y.jpg",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Fantasy"
-      ],
-      "episodes": 12,
-      "status": "RELEASING",
-      "score": 69,
-      "description": "In a land dominated by the formidable Shadow Worlds, most of humanity has been destroyed. To rescue their planet from impending doom, six brave heroes fight a perilous battle…and fail. But there’s a glimpse of hope when Desir, one of the last mages, is suddenly sent back in time 13 years! Now armed ...",
-      "anilistUrl": "https://anilist.co/anime/172192",
-      "watchLinks": [
-        {
-          "site": "Crunchyroll",
-          "url": "https://www.crunchyroll.com/series/GEXH3W207/a-returners-magic-should-be-special"
-        },
-        {
-          "site": "Bilibili TV",
-          "url": "https://www.bilibili.tv/en/media/2432495"
-        }
-      ]
-    },
-    {
-      "id": 189123,
-      "title": "Blue Box Season 2",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx189123-0secXELIhkIW.jpg",
-      "genres": [
-        "Romance",
-        "Slice of Life",
-        "Sports"
-      ],
-      "episodes": 12,
-      "status": "RELEASING",
-      "score": 82,
-      "description": "The second season of Ao no Hako.\n\nAs Taiki and Chinatsu navigate their evolving feelings, a fractured friendship from the past and fierce competition cloud the road to nationals.\n\n(Source: Netflix, edited)...",
-      "anilistUrl": "https://anilist.co/anime/189123",
-      "watchLinks": [
-        {
-          "site": "Netflix",
-          "url": "https://www.netflix.com/title/81663323"
-        }
-      ]
-    },
-    {
-      "id": 211778,
-      "title": "The World's Strongest Witch",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx211778-0MXK5HqVFBYH.jpg",
-      "genres": [
-        "Action",
-        "Comedy",
-        "Fantasy"
-      ],
-      "episodes": null,
-      "status": "RELEASING",
-      "score": 70,
-      "description": "After using her SSS-Rank skill, Internet, to crush her former family’s ambitions, Lorna is free to travel the world. Her next stop is the port town of Aquas, where she hopes to see the sights and chow down on some fresh seafood. But when she arrives, the place is on the brink of destruction thanks t...",
-      "anilistUrl": "https://anilist.co/anime/211778",
-      "watchLinks": [
-        {
-          "site": "Crunchyroll",
-          "url": "https://www.crunchyroll.com/series/GT00384009/the-worlds-strongest-witch"
-        },
-        {
-          "site": "Bilibili TV",
-          "url": "https://www.bilibili.tv/en/media/2432827"
-        },
-        {
-          "site": "YouTube",
-          "url": "https://www.youtube.com/playlist?list=PLLJ_VmZxSJuY"
-        }
-      ]
-    },
-    {
-      "id": 1575,
-      "title": "Code Geass: Lelouch of the Rebellion",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx1575-hsmWM2ydNm1m.jpg",
-      "genres": [
-        "Action",
-        "Drama",
-        "Mecha",
-        "Sci-Fi",
-        "Thriller"
-      ],
-      "episodes": 25,
-      "status": "FINISHED",
-      "score": 85,
-      "description": "On August 10th of the year 2010 the Holy Empire of Britannia began a campaign of conquest, its sights set on Japan. Operations were completed in one month thanks to Britannia's deployment of new mobile humanoid armor vehicles dubbed Knightmare Frames. Japan's rights and identity were stripped away, ...",
-      "anilistUrl": "https://anilist.co/anime/1575",
-      "watchLinks": [
-        {
-          "site": "Netflix",
-          "url": "https://www.netflix.com/title/80065146"
-        },
-        {
-          "site": "YouTube",
-          "url": "https://www.youtube.com/playlist?list=PLxSscENEp7JjAnuR364t-jBwsAaVxuFI-"
-        },
-        {
-          "site": "Hulu",
-          "url": "https://www.hulu.com/series/code-geass-1858aace-a7fb-4d6f-b770-61dc121185b4"
-        },
-        {
-          "site": "Crunchyroll",
-          "url": "https://www.crunchyroll.com/code-geass"
-        }
-      ]
-    },
-    {
-      "id": 1535,
-      "title": "Death Note",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx1535-kUgkcrfOrkUM.jpg",
-      "genres": [
-        "Mystery",
-        "Psychological",
-        "Supernatural",
-        "Thriller"
-      ],
-      "episodes": 37,
-      "status": "FINISHED",
-      "score": 84,
-      "description": "Light Yagami is a genius high school student who is about to learn about life through a book of death. When a bored shinigami, a God of Death, named Ryuk drops a black notepad called a Death Note, Light receives power over life and death with the stroke of a pen. Determined to use this dark gift for...",
-      "anilistUrl": "https://anilist.co/anime/1535",
-      "watchLinks": [
-        {
-          "site": "Hulu",
-          "url": "http://www.hulu.com/death-note"
-        },
-        {
-          "site": "Netflix",
-          "url": "https://www.netflix.com/title/70204970"
-        },
-        {
-          "site": "Tubi TV",
-          "url": "https://tubitv.com/series/1630/death_note"
-        },
-        {
-          "site": "Amazon Prime Video",
-          "url": "https://www.amazon.com/Death-Note/dp/B0B6RMGK8Z"
-        },
-        {
-          "site": "YouTube",
-          "url": "https://youtube.com/playlist?list=PLDDFkfLheQ9hzlWtnCSla1DicLZkllriY"
-        },
-        {
-          "site": "Hoopla",
-          "url": "https://www.hoopladigital.com/television/death-note-subbed-season-1-mamoru-miyano/14733965"
-        },
-        {
-          "site": "Hoopla",
-          "url": "https://www.hoopladigital.com/television/death-note-dubbed-season-1-mamoru-miyano/14733986"
-        },
-        {
-          "site": "Crunchyroll",
-          "url": "https://www.crunchyroll.com/series/G6QWD3EE6"
-        }
-      ]
-    },
-    {
       "id": 161645,
       "title": "The Apothecary Diaries",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx161645-QLbzHXiYRgV2.jpg",
@@ -1093,6 +708,87 @@
         {
           "site": "Hulu",
           "url": "https://www.hulu.com/series/the-apothecary-diaries-d7b5390e-b8cb-4cc3-ba7c-7ed570355d7d"
+        }
+      ]
+    },
+    {
+      "id": 180894,
+      "title": "Romelia War Chronicle",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx180894-o3pz4DWFm3je.png",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Fantasy"
+      ],
+      "episodes": 12,
+      "status": "RELEASING",
+      "score": 74,
+      "description": "Romelia and her party succeed in defeating the Demon King Zelgis, though Prince Henri’s reckless charge forces them into a grueling battle. In the aftermath, Romelia is branded \"dead weight\" for not fighting directly, and the Prince unilaterally breaks off their engagement. Denied a place in the vic...",
+      "anilistUrl": "https://anilist.co/anime/180894",
+      "watchLinks": [
+        {
+          "site": "YouTube",
+          "url": "https://www.youtube.com/@anime.romeliasenki"
+        },
+        {
+          "site": "Crunchyroll",
+          "url": "https://www.crunchyroll.com/series/GT00384007/romelia-war-chronicle"
+        }
+      ]
+    },
+    {
+      "id": 187402,
+      "title": "A Tale of the Secret Saint",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx187402-ReKkLwFmMV3q.jpg",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "episodes": null,
+      "status": "RELEASING",
+      "score": 69,
+      "description": "Fia always dreamed of becoming a knight. Born into a family of knights, she’s the least talented among them, but she still clutches to her hope and trains with everything she has. When the day comes for her to slay a small demon and prove her worth, she ends up face to face with a dragon instead! A ...",
+      "anilistUrl": "https://anilist.co/anime/187402",
+      "watchLinks": [
+        {
+          "site": "Crunchyroll",
+          "url": "https://www.crunchyroll.com/series/GT00371633"
+        },
+        {
+          "site": "Bilibili TV",
+          "url": "https://www.bilibili.tv/en/media/2431959"
+        },
+        {
+          "site": "YouTube",
+          "url": "https://www.youtube.com/playlist?list=PLFsBVQsxttbw"
+        },
+        {
+          "site": "iQ",
+          "url": "https://www.iq.com/album/1tnlbxdm3vt"
+        }
+      ]
+    },
+    {
+      "id": 169581,
+      "title": "Magical Explorer",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx169581-UlAviVH36Hxi.png",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Ecchi",
+        "Fantasy",
+        "Romance"
+      ],
+      "episodes": 13,
+      "status": "RELEASING",
+      "score": 69,
+      "description": "Few titles are more revered among horndogs-(ahem) connoisseurs of Japanese erotic video games-than Magical Explorer. One day, our smut-loving hero wakes up to find he has been reincarnated into the body of the game’s dreamboat protagonist! Or rather, his hapless comic-relief best friend, Kousuke Tak...",
+      "anilistUrl": "https://anilist.co/anime/169581",
+      "watchLinks": [
+        {
+          "site": "Crunchyroll",
+          "url": "https://www.crunchyroll.com/series/GT00384003/magical-explorer"
         }
       ]
     },
@@ -1157,33 +853,30 @@
       ]
     },
     {
-      "id": 202957,
-      "title": "Star Detective Precure!",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx202957-fxZGgJTvwXzP.jpg",
+      "id": 195539,
+      "title": "Cyberpunk: Edgerunners 2",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx195539-4LdfmKIHzuxr.png",
       "genres": [
-        "Mahou Shoujo",
-        "Mystery"
+        "Action",
+        "Drama",
+        "Sci-Fi"
       ],
-      "episodes": 51,
-      "status": "RELEASING",
-      "score": 76,
-      "description": "Anna Akechi is a second-year junior high student living in Makoto Mirai Town. On her 14th birthday, she has a chance encounter with a fairy named Pochitan, and a magical pendant caused her to travel back in time from 2027 to 1999! In the Makoto Mirai Town 28 years in the past, Anna meets Mikuru Koba...",
-      "anilistUrl": "https://anilist.co/anime/202957",
+      "episodes": 10,
+      "status": "FINISHED",
+      "score": 83,
+      "description": "Cyberpunk: Edgerunners 2 pulls you back into Night City, where lives become entangled to the extreme. Weak, a washed-up cyberpunk legend, is now forced to live without chrome as he searches for a sense of purpose in a world that’s passed him by. Meanwhile, the deadly nomad D sets out on a path to re...",
+      "anilistUrl": "https://anilist.co/anime/195539",
       "watchLinks": [
         {
-          "site": "Crunchyroll",
-          "url": "https://www.crunchyroll.com/series/GT00369409"
-        },
-        {
-          "site": "YouTube",
-          "url": "https://www.youtube.com/@precure/videos"
+          "site": "Netflix",
+          "url": "https://www.netflix.com/title/81744227"
         }
       ]
     },
     {
-      "id": 212503,
-      "title": "The Iceblade Sorcerer Shall Rule the World II",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx212503-sXBpRZr96c4e.jpg",
+      "id": 204389,
+      "title": "A Wild Last Boss Appeared! Season 2",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx204389-jCoFCeTthDMy.jpg",
       "genres": [
         "Action",
         "Adventure",
@@ -1191,81 +884,163 @@
       ],
       "episodes": null,
       "status": "RELEASING",
-      "score": 66,
-      "description": "Once dismissed as the sole ordinary student at the elite Arnold Academy of Sorcery, Ray White—secretly, the Iceblade Sorcerer—has finally earned his place. With a new school year comes a new challenge: The Magicks War, a grand competition pitting teams from rival schools against each other. But an o...",
-      "anilistUrl": "https://anilist.co/anime/212503",
+      "score": 74,
+      "description": "The second season of Yasei no Last Boss ga Arawareta!...",
+      "anilistUrl": "https://anilist.co/anime/204389",
       "watchLinks": [
         {
           "site": "Crunchyroll",
-          "url": "https://www.crunchyroll.com/series/GDKHZEP21/the-iceblade-sorcerer-shall-rule-the-world"
+          "url": "https://www.crunchyroll.com/series/GT00361955/a-wild-last-boss-appeared"
         },
         {
-          "site": "Bilibili TV",
-          "url": "https://www.bilibili.tv/en/media/2432333"
+          "site": "YouTube",
+          "url": "https://www.youtube.com/playlist?list=PLbuF5Onrcu9fs9Jo_IR9nZ7WrulQuDup-"
         }
       ]
     },
     {
-      "id": 5114,
-      "title": "Fullmetal Alchemist: Brotherhood",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx5114-nSWCgQlmOMtj.jpg",
+      "id": 206949,
+      "title": "Nia Liston: The Merciless Maiden",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx206949-4HYI3YuP0eLI.png",
       "genres": [
         "Action",
-        "Adventure",
-        "Drama",
         "Fantasy"
       ],
-      "episodes": 64,
-      "status": "FINISHED",
-      "score": 90,
-      "description": "\"In order for something to be obtained, something of equal value must be lost.\"\n\nAlchemy is bound by this Law of Equivalent Exchange—something the young brothers Edward and Alphonse Elric only realize after attempting human transmutation: the one forbidden act of alchemy. They pay a terrible price f...",
-      "anilistUrl": "https://anilist.co/anime/5114",
+      "episodes": 25,
+      "status": "RELEASING",
+      "score": 74,
+      "description": "A great hero lies undefeated on her deathbed, regretting that she never found a foe who could take her down. She never intended to meet her fate anywhere other than on the battlefield, and her peaceful demise has her wishing desperately that things could have been different... But when she suddenly ...",
+      "anilistUrl": "https://anilist.co/anime/206949",
       "watchLinks": [
         {
-          "site": "Hulu",
-          "url": "http://www.hulu.com/fullmetal-alchemist-brotherhood"
+          "site": "HIDIVE",
+          "url": "https://www.hidive.com/season/39540"
         },
         {
-          "site": "Crunchyroll",
-          "url": "http://www.crunchyroll.com/fullmetal-alchemist-brotherhood"
-        },
-        {
-          "site": "Amazon Prime Video",
-          "url": "https://www.amazon.com/One-All/dp/B002T8C202/ref=sr_1_52/146-1307517-0174061?s=instant-video&rps=1&ie=UTF8&qid=1528858933&sr=1-52&refinements=p_n_theme_browse-bin%3A2650364011%2Cp_85%3A2470955011%2Cp_n_entity_type%3A14069184011%7C14069185011"
-        },
-        {
-          "site": "Netflix",
-          "url": "https://www.netflix.com/title/70204981"
+          "site": "Bilibili TV",
+          "url": "https://www.bilibili.tv/en/media/2433665"
         },
         {
           "site": "iQ",
-          "url": "https://www.iq.com/album/s8lu95if3p"
+          "url": "https://www.iq.com/album/tvod2397yt"
         }
       ]
     },
     {
-      "id": 9253,
-      "title": "Steins;Gate",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx9253-tIUXF2gfU8Sg.jpg",
+      "id": 207329,
+      "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/b207329-6VPeZIDfF4Sr.png",
       "genres": [
-        "Drama",
-        "Psychological",
-        "Sci-Fi",
-        "Thriller"
+        "Adventure",
+        "Comedy",
+        "Fantasy",
+        "Slice of Life"
       ],
-      "episodes": 24,
-      "status": "FINISHED",
-      "score": 89,
-      "description": "Self-proclaimed mad scientist Okabe Rintarou lives in a small room in Akihabara, where he invents \"future gadgets\" with fellow lab members Shiina Mayuri, his air-headed childhood friend, and Hashida Itaru, an otaku hacker. The three pass the time by tinkering with their latest creation, a \"Phone Mic...",
-      "anilistUrl": "https://anilist.co/anime/9253",
+      "episodes": 12,
+      "status": "RELEASING",
+      "score": 73,
+      "description": "Rein, an enchanter, is suddenly expelled from his guild one day. But instead of despairing, he declares, “Now I can do anything!” and begins reclaiming the massive number of enhancement points he once poured into his guildmates’ gear, setting off on a brand-new path as an adventurer.\nGathering aroun...",
+      "anilistUrl": "https://anilist.co/anime/207329",
       "watchLinks": [
         {
           "site": "Crunchyroll",
-          "url": "https://www.crunchyroll.com/steinsgate"
+          "url": "https://www.crunchyroll.com/series/GT00384016/"
+        },
+        {
+          "site": "YouTube",
+          "url": "https://www.youtube.com/playlist?list=PLcCDyXGi-y_w"
         },
         {
           "site": "Bilibili TV",
-          "url": "https://www.bilibili.tv/en/media/37207"
+          "url": "https://www.bilibili.tv/en/media/2432178"
+        }
+      ]
+    },
+    {
+      "id": 209499,
+      "title": "TANK CHAIR",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx209499-S0sWFrCpft85.jpg",
+      "genres": [
+        "Action",
+        "Sci-Fi"
+      ],
+      "episodes": null,
+      "status": "RELEASING",
+      "score": 61,
+      "description": "Shizuka takes on the most dangerous of assassin jobs, but she's not the one doing the killing. Rather, it's her brother, Nagi, a strong assassin who took a bullet to protect his sister, leaving him in a comatose state and having to use a wheelchair. However, Shizuka has figured out the key to waking...",
+      "anilistUrl": "https://anilist.co/anime/209499",
+      "watchLinks": [
+        {
+          "site": "Prime Video",
+          "url": "https://www.primevideo.com/detail/0FYBTVJ1JB731K9U0XDE7U20F1"
+        }
+      ]
+    },
+    {
+      "id": 178083,
+      "title": "Tokyo Revengers: War of the Three Titans Arc",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx178083-bg7pg6TCHwtG.jpg",
+      "genres": [
+        "Action",
+        "Drama",
+        "Romance",
+        "Supernatural"
+      ],
+      "episodes": 13,
+      "status": "RELEASING",
+      "score": 78,
+      "description": "Sequel to Tokyo Revengers: Tenjiku-hen....",
+      "anilistUrl": "https://anilist.co/anime/178083",
+      "watchLinks": [
+        {
+          "site": "YouTube",
+          "url": "https://www.youtube.com/@animetoman"
+        },
+        {
+          "site": "Hulu",
+          "url": "https://www.hulu.com/series/1a195a35-e19c-4e36-b609-3b1c451f6ce4"
+        }
+      ]
+    },
+    {
+      "id": 211877,
+      "title": "My Girlfriend's Friend",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx211877-yWQ2r7XmWvG6.jpg",
+      "genres": [
+        "Drama",
+        "Ecchi",
+        "Romance"
+      ],
+      "episodes": 12,
+      "status": "RELEASING",
+      "score": 48,
+      "description": "For the first time in my life, I have a girlfriend. But her friend tempts me with a body that's so seductive... What would you do if your girlfriend's friend came on to you like this? \n\n(Source: Yanmaga, translated)...",
+      "anilistUrl": "https://anilist.co/anime/211877",
+      "watchLinks": [
+        {
+          "site": "OceanVeil",
+          "url": "https://oceanveil.net/anime_titles/537"
+        }
+      ]
+    },
+    {
+      "id": 209872,
+      "title": "Ranma1/2 (2024) Season 3",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx209872-RBeVPqwejHFp.jpg",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Romance"
+      ],
+      "episodes": 12,
+      "status": "RELEASING",
+      "score": 79,
+      "description": "The third season of Ranma 1/2 (2024).\n\nMore rivals and misadventures follow Ranma and Akane as Cologne trains Ryouga, a cookie war crumbles out of control, and Shampoo brews new schemes.\n\n(Source: Netflix, edited)...",
+      "anilistUrl": "https://anilist.co/anime/209872",
+      "watchLinks": [
+        {
+          "site": "Netflix",
+          "url": "https://www.netflix.com/title/81171925"
         }
       ]
     },
@@ -1308,220 +1083,392 @@
       ]
     },
     {
-      "id": 186541,
-      "title": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx186541-caYpLsLmbCh7.jpg",
+      "id": 213657,
+      "title": "Mission: Yozakura Family Season 2 Part 2",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx213657-ORNXVEBCjXaz.jpg",
       "genres": [
         "Action",
         "Comedy",
-        "Drama",
-        "Mecha",
-        "Romance",
-        "Sci-Fi"
+        "Romance"
       ],
-      "episodes": 13,
+      "episodes": null,
       "status": "RELEASING",
-      "score": 69,
-      "description": "Sato Takahiro was an ordinary office worker and hobbyist gamer until the day he woke up on a spaceship–one that strangely resembled a craft from a favorite space-shooter game. With a decked-out ship, a crew full of babes, and a fantastic universe to explore, he's going to make the most of his good l...",
-      "anilistUrl": "https://anilist.co/anime/186541",
+      "score": 73,
+      "description": "The second cour of the second season of Yozakura-san Chi no Daisakusen....",
+      "anilistUrl": "https://anilist.co/anime/213657",
       "watchLinks": [
         {
-          "site": "Crunchyroll",
-          "url": "https://www.crunchyroll.com/series/GT00384006/reborn-as-a-space-mercenary-i-woke-up-piloting-the-strongest-starship"
+          "site": "Hulu",
+          "url": "https://www.hulu.com/series/ac689bea-f955-4d95-8693-7b87b5a309cb"
+        },
+        {
+          "site": "Disney Plus",
+          "url": "https://www.disneyplus.com/browse/entity-ac689bea-f955-4d95-8693-7b87b5a309cb"
         }
       ]
     },
     {
-      "id": 196187,
-      "title": "Smoking Behind the Supermarket with You",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx196187-0dgFi2CPp3xn.jpg",
-      "genres": [
-        "Comedy",
-        "Romance",
-        "Slice of Life"
-      ],
-      "episodes": 12,
-      "status": "FINISHED",
-      "score": 81,
-      "description": "Sasaki is an overworked salaryman drifting through the corporate grind, sustained by cigarettes and the cheerful service and smile of Yamada, the clerk at his favorite supermarket. But one night after a grueling shift, he arrives late to find Yamada nowhere to be seen. With nowhere left to smoke, hi...",
-      "anilistUrl": "https://anilist.co/anime/196187",
-      "watchLinks": [
-        {
-          "site": "Crunchyroll",
-          "url": "https://www.crunchyroll.com/series/GT00378116/smoking-behind-the-supermarket-with-you"
-        },
-        {
-          "site": "Netflix",
-          "url": "https://www.netflix.com/title/82757039"
-        }
-      ]
-    },
-    {
-      "id": 4224,
-      "title": "Toradora!",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx4224-PXVMBLNwy2aF.jpg",
-      "genres": [
-        "Comedy",
-        "Drama",
-        "Romance",
-        "Slice of Life"
-      ],
-      "episodes": 25,
-      "status": "FINISHED",
-      "score": 77,
-      "description": "Ryuuji Takasu is a gentle high school student with a love for housework; but in contrast to his kind nature, he has an intimidating face that often gets him labeled as a delinquent. On the other hand is Taiga Aisaka, a small, doll-like student, who is anything but a cute and fragile girl. Equipped w...",
-      "anilistUrl": "https://anilist.co/anime/4224",
-      "watchLinks": [
-        {
-          "site": "Crunchyroll",
-          "url": "http://www.crunchyroll.com/toradora"
-        },
-        {
-          "site": "Amazon Prime Video",
-          "url": "https://www.amazon.com/dp/B07L7D9ZTJ/"
-        },
-        {
-          "site": "Netflix",
-          "url": "https://www.netflix.com/title/80049275"
-        },
-        {
-          "site": "Tubi TV",
-          "url": "https://tubitv.com/series/300007821/toradora"
-        }
-      ]
-    },
-    {
-      "id": 14719,
-      "title": "JoJo's Bizarre Adventure (TV)",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx14719-VT5dRzTBSZ0w.jpg",
+      "id": 159042,
+      "title": "Reincarnated as a Sword Season 2",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx159042-GGFwlDskc5vR.png",
       "genres": [
         "Action",
         "Adventure",
-        "Supernatural"
+        "Fantasy"
       ],
-      "episodes": 26,
-      "status": "FINISHED",
-      "score": 77,
-      "description": "Beginning its tale in 19th century England, young aristocrat Jonathan Joestar finds himself locked in bitter rivalry with Dio Brando, a low-born boy who Jonathan's father took under his wing after the death of Dio's father. Discontent with his station in life, Dio's fathomless lust to reign over all...",
-      "anilistUrl": "https://anilist.co/anime/14719",
+      "episodes": 12,
+      "status": "RELEASING",
+      "score": 75,
+      "description": "The second season of Tensei Shitara Ken Deshita.\nNote: Each episode was streamed one week in advance of the TV broadcast starting on October 1, 2026 on Abema. Regular broadcasting began on October 8, 2026....",
+      "anilistUrl": "https://anilist.co/anime/159042",
       "watchLinks": [
         {
-          "site": "Netflix",
-          "url": "https://www.netflix.com/title/80179831"
-        },
-        {
-          "site": "Tubi TV",
-          "url": "https://tubitv.com/series/1823/jojos_bizarre_adventure"
-        },
-        {
-          "site": "Crunchyroll",
-          "url": "https://www.crunchyroll.com/jojos-bizarre-adventure"
-        },
-        {
-          "site": "iQ",
-          "url": "https://www.iq.com/album/jojo's-bizarre-adventure-xga0etu9bl?frmrp=play&frmb=album_information&frmrs=album"
-        },
-        {
-          "site": "Hoopla",
-          "url": "https://www.hoopladigital.com/television/jojos-bizarre-adventure-subbed-season-1-matthew-mercer/14733908"
-        },
-        {
-          "site": "Hoopla",
-          "url": "https://www.hoopladigital.com/television/jojos-bizarre-adventure-dubbed-season-1-matthew-mercer/14668133"
+          "site": "HIDIVE",
+          "url": "https://www.hidive.com/season/39506"
         },
         {
           "site": "Amazon Prime Video",
-          "url": "https://www.amazon.com/gp/video/detail/B0B8NCTBN7/ref=atv_dp_season_select_s1"
+          "url": "https://www.amazon.com/gp/video/detail/B0HLCHQS6T"
         },
         {
-          "site": "Hulu",
-          "url": "https://www.hulu.com/series/jojos-bizarre-adventure-3f2ffb64-2424-44a5-b229-4371dccb1d6f"
+          "site": "iQ",
+          "url": "https://www.iq.com/album/1v4ebkyoz21"
         },
         {
           "site": "YouTube",
-          "url": "https://www.youtube.com/playlist?list=PLwLSw1_eDZl0CVpnjetepbYfC4ZuePqo6"
-        }
-      ]
-    },
-    {
-      "id": 189046,
-      "title": "Re:ZERO -Starting Life in Another World- Season 4",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx189046-yaHWtS5FII46.jpg",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Drama",
-        "Fantasy",
-        "Psychological",
-        "Romance",
-        "Thriller"
-      ],
-      "episodes": 19,
-      "status": "FINISHED",
-      "score": 90,
-      "description": "In the deadly battle at Priestella, Subaru and his allies emerged victorious, but at great cost. As Subaru searches for a way to save Rem, Crusch, and Julius, he learns of a \"wise woman,\" Shaula, an all-seeing being said to possess every form of knowledge, who resides at the Pleiades Watchtower. Sub...",
-      "anilistUrl": "https://anilist.co/anime/189046",
-      "watchLinks": [
-        {
-          "site": "Crunchyroll",
-          "url": "https://www.crunchyroll.com/series/GRGG9798R"
-        },
-        {
-          "site": "iQ",
-          "url": "https://www.iq.com/album/re-zero-starting-life-in-another-world-season-4-2026-201wmt3pwgh"
+          "url": "https://www.youtube.com/playlist?list=PLcSpWjb7H0lk"
         },
         {
           "site": "Bilibili TV",
-          "url": "https://www.bilibili.tv/en/media/2342439"
-        },
-        {
-          "site": "YouTube",
-          "url": "https://www.youtube.com/playlist?list=PLwLSw1_eDZl3RN7t6wesJqlUkSUN6FHKF"
-        },
-        {
-          "site": "YouTube",
-          "url": "https://www.youtube.com/@Rezero_official"
+          "url": "https://www.bilibili.tv/en/media/2432099"
         }
       ]
     },
     {
-      "id": 203275,
-      "title": "Devils' Crest",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/b203275-YyNHygkzIjMC.jpg",
+      "id": 211778,
+      "title": "The World's Strongest Witch",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx211778-0MXK5HqVFBYH.jpg",
       "genres": [
         "Action",
-        "Adventure",
+        "Comedy",
         "Fantasy"
       ],
       "episodes": null,
       "status": "RELEASING",
-      "score": 53,
-      "description": "Sixth-grader Yuuma Ashihara and his twin sister, Sawa, are playing Actual Magic, a brand-new virtual reality MMORPG, when it suddenly begins fusing with the real world. Amid all the chaos and confusion, it becomes clear that death is lurking around every corner, including when Yuuma runs into his cl...",
-      "anilistUrl": "https://anilist.co/anime/203275",
-      "watchLinks": [
-        {
-          "site": "Prime Video",
-          "url": "https://www.primevideo.com/detail/0J35D20PPSSNACER7Z6BEAHQFW"
-        }
-      ]
-    },
-    {
-      "id": 205896,
-      "title": "Full Clearing Another World under a Goddess with Zero Believers",
-      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx205896-ElrV8oVAsuax.jpg",
-      "genres": [
-        "Adventure",
-        "Fantasy"
-      ],
-      "episodes": null,
-      "status": "RELEASING",
-      "score": 65,
-      "description": "RPG player Makoto Takatsuki is hurled into another world with awful skills and stats. But he soon meets a goddess named Noah, who asks him to become her 1st believer in return for blessings.\n\n(Source: J-Novel Club)...",
-      "anilistUrl": "https://anilist.co/anime/205896",
+      "score": 70,
+      "description": "After using her SSS-Rank skill, Internet, to crush her former family’s ambitions, Lorna is free to travel the world. Her next stop is the port town of Aquas, where she hopes to see the sights and chow down on some fresh seafood. But when she arrives, the place is on the brink of destruction thanks t...",
+      "anilistUrl": "https://anilist.co/anime/211778",
       "watchLinks": [
         {
           "site": "Crunchyroll",
-          "url": "https://www.crunchyroll.com/series/GT00383992/full-clearing-another-world-under-a-goddess-with-zero-believers"
+          "url": "https://www.crunchyroll.com/series/GT00384009/the-worlds-strongest-witch"
+        },
+        {
+          "site": "Bilibili TV",
+          "url": "https://www.bilibili.tv/en/media/2432827"
+        },
+        {
+          "site": "YouTube",
+          "url": "https://www.youtube.com/playlist?list=PLLJ_VmZxSJuY"
+        }
+      ]
+    },
+    {
+      "id": 918,
+      "title": "Gintama",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx918-iOaeBVUn4uK7.jpg",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Drama",
+        "Sci-Fi"
+      ],
+      "episodes": 201,
+      "status": "FINISHED",
+      "score": 85,
+      "description": "Life isn't easy in feudal Japan... especially since the aliens landed and conquered everything! Oh sure, the new health care is great, but the public ban on the use of swords has left a lot of defeated samurai with a difficult decision to make concerning their future career paths! This is especially...",
+      "anilistUrl": "https://anilist.co/anime/918",
+      "watchLinks": [
+        {
+          "site": "Crunchyroll",
+          "url": "http://www.crunchyroll.com/gintama"
+        },
+        {
+          "site": "Hulu",
+          "url": "https://www.hulu.com/watch/ac878112-42a2-4fec-9242-0a30dbc55e08"
+        },
+        {
+          "site": "Netflix",
+          "url": "https://www.netflix.com/jp-en/title/80237814"
+        },
+        {
+          "site": "YouTube",
+          "url": "https://www.youtube.com/@gintama_channel_official"
+        }
+      ]
+    },
+    {
+      "id": 5114,
+      "title": "Fullmetal Alchemist: Brotherhood",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx5114-nSWCgQlmOMtj.jpg",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Fantasy"
+      ],
+      "episodes": 64,
+      "status": "FINISHED",
+      "score": 90,
+      "description": "\"In order for something to be obtained, something of equal value must be lost.\"\n\nAlchemy is bound by this Law of Equivalent Exchange—something the young brothers Edward and Alphonse Elric only realize after attempting human transmutation: the one forbidden act of alchemy. They pay a terrible price f...",
+      "anilistUrl": "https://anilist.co/anime/5114",
+      "watchLinks": [
+        {
+          "site": "Hulu",
+          "url": "http://www.hulu.com/fullmetal-alchemist-brotherhood"
+        },
+        {
+          "site": "Crunchyroll",
+          "url": "http://www.crunchyroll.com/fullmetal-alchemist-brotherhood"
+        },
+        {
+          "site": "Amazon Prime Video",
+          "url": "https://www.amazon.com/One-All/dp/B002T8C202/ref=sr_1_52/146-1307517-0174061?s=instant-video&rps=1&ie=UTF8&qid=1528858933&sr=1-52&refinements=p_n_theme_browse-bin%3A2650364011%2Cp_85%3A2470955011%2Cp_n_entity_type%3A14069184011%7C14069185011"
+        },
+        {
+          "site": "Netflix",
+          "url": "https://www.netflix.com/title/70204981"
+        },
+        {
+          "site": "iQ",
+          "url": "https://www.iq.com/album/s8lu95if3p"
+        }
+      ]
+    },
+    {
+      "id": 130298,
+      "title": "The Eminence in Shadow",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx130298-YMdcKHytpWNH.jpg",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Fantasy"
+      ],
+      "episodes": 20,
+      "status": "FINISHED",
+      "score": 81,
+      "description": "Some people just aren’t suited to playing the part of the flashy, in-your-face hero or the dastardly, mustache-twirling villain with larger-than-life panache. Instead, they operate in the shadows and pull the strings of society through wit and cleverness. That’s the role Cid wants to play when he’s ...",
+      "anilistUrl": "https://anilist.co/anime/130298",
+      "watchLinks": [
+        {
+          "site": "HIDIVE",
+          "url": "https://www.hidive.com/tv/the-eminence-in-shadow"
+        },
+        {
+          "site": "Bilibili TV",
+          "url": "https://www.bilibili.tv/en/media/1066507"
+        },
+        {
+          "site": "Amazon Prime Video",
+          "url": "https://www.primevideo.com/detail/0PXZCO5NGDNH8OWTJIDTEB8IEF/ref=atv_dp_season_select_s1"
+        },
+        {
+          "site": "Hulu",
+          "url": "https://www.hulu.com/series/the-eminence-in-shadow-66f37cf4-dba5-4511-ae26-e4092df1668b"
+        },
+        {
+          "site": "Netflix",
+          "url": "https://www.netflix.com/title/81642096"
+        }
+      ]
+    },
+    {
+      "id": 172463,
+      "title": "JUJUTSU KAISEN Season 3: The Culling Game Part 1",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx172463-LnXqHzt74SJL.jpg",
+      "genres": [
+        "Action",
+        "Drama",
+        "Supernatural"
+      ],
+      "episodes": 12,
+      "status": "FINISHED",
+      "score": 86,
+      "description": "After the Shibuya Incident, a deadly jujutsu battle known as the Culling Game orchestrated by Noritoshi Kamo erupts across ten colonies in Japan.\nHaunted by guilt over the mass killings in Shibuya and wary of Sukuna’s interest in Fushiguro, Itadori chooses not to return to Jujutsu High. Instead, he ...",
+      "anilistUrl": "https://anilist.co/anime/172463",
+      "watchLinks": [
+        {
+          "site": "Crunchyroll",
+          "url": "https://www.crunchyroll.com/series/GRDV0019R/jujutsu-kaisen"
+        },
+        {
+          "site": "iQ",
+          "url": "https://www.iq.com/album/12ujg5r4dm1"
+        },
+        {
+          "site": "Bilibili TV",
+          "url": "https://www.bilibili.tv/en/media/2288197"
+        },
+        {
+          "site": "YouTube",
+          "url": "https://www.youtube.com/playlist?list=PLxSscENEp7JhRHMXloduRBZmrGlDW5gmC"
+        }
+      ]
+    },
+    {
+      "id": 176301,
+      "title": "The Apothecary Diaries Season 2",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx176301-TIGmldLffQGX.jpg",
+      "genres": [
+        "Drama",
+        "Mystery"
+      ],
+      "episodes": 24,
+      "status": "FINISHED",
+      "score": 88,
+      "description": "Using her wit and vast knowledge of medicines and poisons alike, Maomao played a pivotal role in solving a series of mysteries and conspiracies that plagued the imperial court. Having recently come to terms with the secrets of her parents, she returns to fulfill her normal duties on behalf of the em...",
+      "anilistUrl": "https://anilist.co/anime/176301",
+      "watchLinks": [
+        {
+          "site": "Crunchyroll",
+          "url": "https://www.crunchyroll.com/series/G3KHEVDJ7/the-apothecary-diaries"
+        },
+        {
+          "site": "Netflix",
+          "url": "https://www.netflix.com/title/81712068"
+        }
+      ]
+    },
+    {
+      "id": 207191,
+      "title": "Hello, I am a Witch and my Crush Wants me to Make a Love Potion!",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx207191-VgkIzfH92WoZ.jpg",
+      "genres": [
+        "Fantasy",
+        "Romance"
+      ],
+      "episodes": 12,
+      "status": "RELEASING",
+      "score": 76,
+      "description": "“Make me a love potion.”\n\nAnd with that single sentence, the Good Witch of the Lake’s secret crush on the dashing Sir Harij ends in heartbreak. Still, when he promises to help her gather the ingredients, Rose is thrilled at the chance to gaze upon a man she’d normally never get to interact with. She...",
+      "anilistUrl": "https://anilist.co/anime/207191",
+      "watchLinks": [
+        {
+          "site": "Crunchyroll",
+          "url": "https://www.crunchyroll.com/series/GT00378072/hello-i-am-a-witch-and-my-crush-wants-me-to-make-a-love-potion"
+        }
+      ]
+    },
+    {
+      "id": 213658,
+      "title": "Ace of the Diamond act II -Second Season-",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx213658-D3BPJaqawLxS.png",
+      "genres": [
+        "Sports"
+      ],
+      "episodes": null,
+      "status": "RELEASING",
+      "score": 83,
+      "description": "Sequel to Diamond no Ace act II: Second Season....",
+      "anilistUrl": "https://anilist.co/anime/213658",
+      "watchLinks": [
+        {
+          "site": "Crunchyroll",
+          "url": "https://www.crunchyroll.com/series/GYX0MZ58R/ace-of-the-diamond"
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "title": "Monster",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx19-gtMC64182sm4.jpg",
+      "genres": [
+        "Drama",
+        "Horror",
+        "Mystery",
+        "Psychological",
+        "Thriller"
+      ],
+      "episodes": 74,
+      "status": "FINISHED",
+      "score": 88,
+      "description": "Dr. Kenzo Tenma is a renowned Japanese brain surgeon working at a leading hospital in Germany. One night, Dr. Tenma risks his reputation and career to save the life of a critically wounded young boy over that of the town mayor who had been planning to support the hospital financially. A string of my...",
+      "anilistUrl": "https://anilist.co/anime/19",
+      "watchLinks": [
+        {
+          "site": "Hulu",
+          "url": "https://www.hulu.jp/naoki-urasawas-monster/"
+        },
+        {
+          "site": "Netflix",
+          "url": "https://www.netflix.com/title/81409869"
+        },
+        {
+          "site": "Amazon Prime Video",
+          "url": "https://www.amazon.com/gp/video/detail/B003BM4IFM/"
+        }
+      ]
+    },
+    {
+      "id": 16498,
+      "title": "Attack on Titan",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx16498-buvcRTBx4NSm.jpg",
+      "genres": [
+        "Action",
+        "Drama",
+        "Fantasy",
+        "Mystery"
+      ],
+      "episodes": 25,
+      "status": "FINISHED",
+      "score": 85,
+      "description": "Several hundred years ago, humans were nearly exterminated by titans. Titans are typically several stories tall, seem to have no intelligence, devour human beings and, worst of all, seem to do it for the pleasure rather than as a food source. A small percentage of humanity survived by walling themse...",
+      "anilistUrl": "https://anilist.co/anime/16498",
+      "watchLinks": [
+        {
+          "site": "Crunchyroll",
+          "url": "http://www.crunchyroll.com/attack-on-titan"
+        },
+        {
+          "site": "Hulu",
+          "url": "http://www.hulu.com/attack-on-titan"
+        },
+        {
+          "site": "Adult Swim",
+          "url": "https://www.adultswim.com/videos/attack-on-titan"
+        },
+        {
+          "site": "iQ",
+          "url": "https://www.iq.com/album/xq12ps94l5"
+        },
+        {
+          "site": "YouTube",
+          "url": "https://youtube.com/@attackontitan_officialchannel"
+        },
+        {
+          "site": "YouTube",
+          "url": "https://www.youtube.com/playlist?list=PLMvWCsColKaM"
+        }
+      ]
+    },
+    {
+      "id": 195571,
+      "title": "The Vermilion Mask",
+      "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx195571-fvj7u5GI7BRT.jpg",
+      "genres": [
+        "Action",
+        "Drama",
+        "Supernatural"
+      ],
+      "episodes": null,
+      "status": "RELEASING",
+      "score": 67,
+      "description": "\"The Mask” gives power to anyone who wears it.\n\nAt times, that means endless possibility, or unimaginable tragedy…\n\nPeru, pupil of the legendary mask maker Gaston Roux, becomes controlled by the “Mask of the Warrior God,” and unintentionally kills his friends, and even his own master.\n\nIn order to p...",
+      "anilistUrl": "https://anilist.co/anime/195571",
+      "watchLinks": [
+        {
+          "site": "Crunchyroll",
+          "url": "https://www.crunchyroll.com/series/GT00384015"
         }
       ]
     }
